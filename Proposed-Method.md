@@ -1,4 +1,4 @@
-#  Automated Car Sales Management 
+##  Automated Car Sales Management 
 Through the software user can add, update and search the availability of cars. 
 Our proposed system has following advantages:
 * User friendly interface
