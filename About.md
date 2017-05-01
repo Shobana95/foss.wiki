@@ -1,7 +1,11 @@
 ### Introduction
 Car Sales Management System is an application written in Java to enable users to access data comfortably. The GUI application in Java access the datastore i.e. the back-end using SQL queries. 
 SQL queries are used to create and manage tables in the back-end that stores all the data about availability of cars in the company. Our software is easy to use for both beginners and advanced users. It features 
-a familiar and a well-thought, and attractive user interface, combined with strong searching, insertion and reporting capabilities.The database will also contain the details of the car such as the * model name * kilometers travelled * price *  year
+a familiar and a well-thought, and attractive user interface, combined with strong searching, insertion and reporting capabilities.The database will also contain the details of the car such as the 
+* model name 
+* kilometers travelled 
+* price 
+*  year
 
 
 This project has the following modules:
